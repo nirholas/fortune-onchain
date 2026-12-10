@@ -1,6 +1,28 @@
 {
   "name": "fortune-onchain",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps your text in a SHA-256 hashed JSON claim with a byte meter against Solana's 4,096-byte v1 limit. It does not generate fortunes or verify anything on chain; you can recompute the hash. Runs locally.",
+  "keywords": [
+    "sha256",
+    "content-hash",
+    "claim",
+    "sha256",
+    "web-crypto",
+    "solana",
+    "transaction-v1",
+    "wallet-standard",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/fortune-onchain/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/fortune-onchain.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/fortune-onchain/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

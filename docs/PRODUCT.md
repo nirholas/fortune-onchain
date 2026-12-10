@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate deterministic fortunes whose seed and result can be verified later.
+Wrap your text in a hashed JSON `claim` record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not generate fortunes or verify anything on chain.
 
 ## User flow
 
